@@ -1,0 +1,670 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "createCake": "Create my Cake",
+    "myOrders": "My Orders",
+    "dashboard": "Dashboard",
+    "analytics": "Analytics",
+    "orders": "Orders",
+    "purchases": "Purchases",
+    "products": "Products",
+    "login": "Login",
+    "logout": "Logout",
+    "menu": "Menu",
+    "cart": "Cart ({{count}} items)"
+  },
+  "home": {
+    "hero": {
+      "badge": "HOUSE OF EXCELLENCE",
+      "title": "The Art of Pastry",
+      "subtitle1": "Excellence in French artisanal craftsmanship enhanced by exceptional ingredients.",
+      "subtitle2": "Each creation is an invitation to a unique sensory journey.",
+      "cta": "Explore the Collection",
+      "secondaryCta": "Heritage & Passion",
+      "scroll": "Discover"
+    },
+    "features": {
+      "badge": "Our Values",
+      "title": "Why choose us?",
+      "quality": {
+        "title": "Quality Craftsmanship",
+        "desc": "Each creation is prepared with care and passion by our expert pastry chefs."
+      },
+      "ingredients": {
+        "title": "Fresh Ingredients",
+        "desc": "We use only fresh and high-quality ingredients."
+      },
+      "love": {
+        "title": "Made with Love",
+        "desc": "Each cake is a work of art created with passion and dedication."
+      },
+      "custom": {
+        "title": "Custom Creations",
+        "desc": "We create personalized pastries according to your tastes."
+      }
+    },
+    "gallery": {
+      "badge": "Our Gallery",
+      "title": "Our Creations",
+      "subtitle": "Discover our selection of artisanal pastries"
+    },
+    "about": {
+      "badge": "Our Story",
+      "title": "A passion passed down through generations",
+      "text": "Since our creation, we have been committed to creating exceptional pastries that awaken your senses and create unforgettable moments. Each cake, each dessert is a unique work of art, prepared with the best ingredients and special attention to detail.",
+      "stats": {
+        "experience": "Years of experience",
+        "creations": "Unique creations",
+        "clients": "Satisfied clients"
+      }
+    },
+    "cta": {
+      "title": "Ready to discover our creations?",
+      "text": "Browse our catalog and let yourself be seduced by our artisanal delights",
+      "button": "View our products"
+    },
+    "footer": {
+      "description": "Excellence in French artisanal craftsmanship in Casablanca. Unique creations for exceptional moments.",
+      "navTitle": "Navigation",
+      "contactTitle": "Contact",
+      "findUs": "Find us",
+      "rights": "© 2024 Artisanal Pastry. All rights reserved.",
+      "legal": "Legal Mentions",
+      "cgv": "Terms & Conditions",
+      "contact": "Contact",
+      "surMesure": "Custom Made"
+    }
+  },
+  "shop": {
+    "hero": {
+      "badge": "HOUSE OF EXCELLENCE",
+      "chefBadge": "Creation Workshop",
+      "title": "The Collection",
+      "chefTitle": "Master Pastry Chef",
+      "subtitle": "Excellence in French craftsmanship through our iconic creations.",
+      "chefSubtitle": "The art of enhancing each ingredient into a unique creation."
+    },
+    "filters": {
+      "searchPlaceholder": "Search for a product..."
+    },
+    "categories": {
+      "all": "All",
+      "cake": "Cakes",
+      "pastry": "Pastries",
+      "dessert": "Desserts",
+      "special": "Specials"
+    },
+    "product": {
+      "modifier": "Edit",
+      "ajouter": "Add",
+      "details": "Details",
+      "unavailable": "Unavailable",
+      "stock": "Stock: {{count}}",
+      "outOfStock": "Out of Stock",
+      "addToCartAria": "Add {{name}} to cart"
+    },
+    "empty": {
+      "title": "No products found",
+      "text": "Try modifying your search criteria",
+      "reset": "Reset filters"
+    },
+    "messages": {
+      "errorLoading": "Error while loading products",
+      "noProducts": "No products found in the database.",
+      "chefNoOrder": "Chefs cannot order",
+      "outOfStock": "{{name}} is out of stock",
+      "insufficientStock": "Insufficient stock for {{name}}",
+      "addedToCart": "{{name}} added to cart"
+    }
+  },
+  "checkout": {
+    "steps": {
+      "cart": "Cart",
+      "delivery": "Delivery",
+      "payment": "Payment",
+      "confirm": "Confirmation"
+    },
+    "chef": {
+      "title": "Access reserved for customers",
+      "text": "As a chef, you cannot place orders.",
+      "dashboard": "Go to Dashboard"
+    },
+    "errors": {
+      "errorPrefix": "Error: ",
+      "orderNotFound": "Order not found or already paid",
+      "loadError": "Error while loading order",
+      "loginRequired": "Please log in to order",
+      "termsRequired": "Please accept terms and conditions"
+    },
+    "cart": {
+      "title": "Cart summary",
+      "empty": "Your cart is empty",
+      "emptyText": "Add some delicious pastries to get started",
+      "viewShop": "View shop",
+      "continue": "Continue shopping",
+      "summary": "Order summary",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "deliveryFee": "Delivery fee",
+      "free": "Free",
+      "total": "Total",
+      "next": "Proceed to delivery"
+    },
+    "delivery": {
+      "title": "Delivery information",
+      "address": "Address *",
+      "addressPlaceholder": "123 Pastry Street",
+      "city": "City *",
+      "cityPlaceholder": "Paris",
+      "postalCode": "Postal Code *",
+      "postalCodePlaceholder": "75001",
+      "phone": "Phone *",
+      "phonePlaceholder": "06 12 34 56 78",
+      "date": "Delivery date *",
+      "timeSlot": "Time slot *",
+      "notes": "Delivery instructions (optional)",
+      "notesPlaceholder": "Ex: Ring on 2nd floor, gate code: 1234...",
+      "back": "Back to cart",
+      "next": "Proceed to payment"
+    },
+    "payment": {
+      "title": "Payment method",
+      "card": "Credit card",
+      "cardDesc": "Visa, Mastercard, CB",
+      "cash": "Cash on delivery",
+      "cashDesc": "Cash or card",
+      "secure": "Secure",
+      "terms": "I accept the",
+      "termsLink": "terms and conditions",
+      "back": "Back to delivery",
+      "pay": "Pay {{amount}} €"
+    },
+    "confirm": {
+      "title": "Order summary",
+      "successTitle": "Order confirmed!",
+      "text": "Thank you for your order. You will receive a confirmation email.",
+      "orderNumber": "Order #{{number}}",
+      "viewOrders": "View my orders",
+      "itemsTitle": "Items ({{count}})",
+      "deliveryTitle": "Delivery",
+      "paymentTitle": "Payment",
+      "quote": "On Quote"
+    },
+    "summary": {
+      "title": "Summary",
+      "itemsCount": "Subtotal ({{count}} items)",
+      "discount": "Discount ({{code}})",
+      "free": "Free",
+      "freeDeliveryNote": "Only {{amount}} € left for free delivery!",
+      "total": "Total",
+      "toDefine": "To be defined"
+    },
+    "customization": {
+      "title": "Real-Time Configurator",
+      "subtitle": "Personalize your creation with instant preview"
+    },
+    "ai": {
+      "title": "Image Generator",
+      "description": "The assistant's prompt has been automatically added below. You can modify it or click generate directly.",
+      "placeholder": "The prompt will appear here...",
+      "generate": "Generate AI Visual",
+      "retry": "Retry generation",
+      "error": "The main service is temporarily saturated.",
+      "hint": "Tip: If the error persists, try a simpler prompt or wait a few moments.",
+      "success": "This visual will be sent to the Chef for your quote request.",
+      "generated": "AI Generated",
+      "preview": "Your personalized cake",
+      "steps": {
+        "requesting": "Connecting to service...",
+        "polling": "Creating cake (AI)...",
+        "loading": "Displaying visual...",
+        "idle": "Generate visual"
+      }
+    },
+    "configurator": {
+      "preview": "Real-Time Preview",
+      "estimatedPrice": "Estimated price:",
+      "parts": "Portions:",
+      "allergies": "Allergies:",
+      "title": "Personalize your creation",
+      "messageLabel": "Cake message (max 30 characters)",
+      "messagePlaceholder": "Ex: Happy Birthday!",
+      "portionsLabel": "Number of portions",
+      "eventLabel": "Event type",
+      "colorLabel": "Main color",
+      "decorationsLabel": "Additional decorations",
+      "allergiesLabel": "Allergies / Dietary requirements",
+      "specialRequestLabel": "Special request to the Chef",
+      "specialRequestPlaceholder": "Specify your wishes for colors, themes or specific ingredients here...",
+      "options": {
+        "allergies": {
+          "gluten-free": "Gluten-free",
+          "lactose-free": "Lactose-free",
+          "vegan": "Vegan",
+          "nut-free": "Nut-free"
+        },
+        "events": {
+          "birthday": "Birthday",
+          "wedding": "Wedding",
+          "baptism": "Baptism",
+          "corporate": "Corporate event",
+          "other": "Other"
+        },
+        "colors": {
+          "Rose": "Pink",
+          "Bleu": "Blue",
+          "Vert": "Green",
+          "Jaune": "Yellow",
+          "Violet": "Purple",
+          "Blanc": "White",
+          "Chocolat": "Chocolate"
+        },
+        "decorations": {
+          "flowers": "Flowers",
+          "chocolate": "Chocolate",
+          "fruits": "Fruits",
+          "gold": "Gold details",
+          "ribbon": "Ribbon"
+        }
+      }
+    },
+    "actions": {
+      "back": "← Back",
+      "continue": "Continue",
+      "nextPayment": "Proceed to payment",
+      "verifyOrder": "Verify order",
+      "confirm": "Confirm ({{amount}} €)",
+      "processing": "Processing..."
+    },
+    "security": {
+      "securePayment": "Secure payment",
+      "carefulDelivery": "Careful delivery"
+    },
+    "messages": {
+      "success": "Order placed successfully!",
+      "paymentSuccess": "Payment accepted!",
+      "error": "An error occurred"
+    }
+  },
+  "auth": {
+    "brand": {
+      "title": "The art of pastry at your fingertips",
+      "subtitle": "Discover our artisanal creations and order in a few clicks"
+    },
+    "tabs": {
+      "login": "Login",
+      "register": "Register"
+    },
+    "header": {
+      "login": {
+        "title": "Welcome back!",
+        "subtitle": "Log in to access your space"
+      },
+      "register": {
+        "title": "Create an account",
+        "subtitle": "Join our gourmet community"
+      }
+    },
+    "login": {
+      "title": "Login",
+      "button": "Log In",
+      "switch": "No account? Register"
+    },
+    "register": {
+      "title": "Registration",
+      "button": "Create my account",
+      "switch": "Already have an account? Log In"
+    },
+    "fields": {
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "password": "Password",
+      "passwordPlaceholder": "••••••••",
+      "confirmPassword": "Confirm Password",
+      "type": "Account Type",
+      "chefConfirmation": "Chef Confirmation Word",
+      "chefPlaceholder": "Enter confirmation word",
+      "chefHint": "Contact administrator to get it"
+    },
+    "roles": {
+      "client": "Client",
+      "clientDesc": "Order pastries",
+      "chef": "Chef",
+      "chefDesc": "Manage the shop"
+    },
+    "divider": "or continue with",
+    "social": {
+      "google": "Google",
+      "facebook": "Facebook"
+    },
+    "errors": {
+      "emailNotConfirmed": "Please confirm your email before logging in.",
+      "invalidCredentials": "Incorrect email or password.",
+      "tooManyRequests": "Too many attempts. Please wait a moment.",
+      "network": "Network connection error. Check your internet connection.",
+      "unexpected": "An unexpected error occurred",
+      "resendSuccess": "Confirmation email resent!",
+      "resendError": "Error while sending",
+      "passwordsDontMatch": "Passwords do not match",
+      "passwordTooShort": "Password must be at least 6 characters long",
+      "chefWordLoading": "Loading confirmation word. Please wait...",
+      "chefWordIncorrect": "Incorrect chef confirmation word.",
+      "emailAlreadyRegistered": "This email is already registered.",
+      "userNotCreated": "Error: No user created.",
+      "enterEmail": "Please enter your email"
+    },
+    "messages": {
+      "registerSuccess": "Registration successful!",
+      "registerSuccessConfirm": "Registration successful! Check your email to confirm your account."
+    },
+    "resendBtn": "Resend email",
+    "passwordStrength": {
+      "weak": "Weak",
+      "medium": "Medium",
+      "strong": "Strong"
+    }
+  },
+  "common": {
+    "chefRole": "Pastry Chef",
+    "loading": "Loading..."
+  },
+  "cart": {
+    "title": "My Cart",
+    "quote": "On Quote",
+    "chef": {
+      "title": "Access reserved for customers",
+      "text": "As a chef, you cannot place orders.",
+      "dashboard": "Go to Dashboard"
+    },
+    "empty": {
+      "title": "Your cart is empty",
+      "text": "Add products from the shop",
+      "cta": "Go to shop"
+    },
+    "summary": {
+      "title": "Summary",
+      "subtotal": "Subtotal",
+      "delivery": "Delivery",
+      "deliveryPending": "Calculated at next step",
+      "totalPending": "Provisional total",
+      "quoteNotice": "* Your cart includes a quote request. Final price will be validated by the Chef."
+    },
+    "actions": {
+      "remove": "Remove",
+      "sendQuote": "Send request to Chef",
+      "checkout": "Proceed to checkout"
+    },
+    "messages": {
+      "loginRequired": "Please log in to validate your cart",
+      "empty": "Your cart is empty",
+      "quoteSent": "Quote request sent successfully! The Chef will respond soon.",
+      "quoteError": "Error sending your request. Please try again."
+    }
+  },
+  "profile": {
+    "title": "My Profile",
+    "subtitle": "Manage your personal and delivery information",
+    "sections": {
+      "personal": "Personal Information",
+      "delivery": "Default Delivery Address"
+    },
+    "fields": {
+      "email": "Email",
+      "emailHint": "Email cannot be changed",
+      "fullName": "Full name",
+      "phone": "Phone",
+      "address": "Address",
+      "postalCode": "Postal Code",
+      "city": "City"
+    },
+    "placeholders": {
+      "fullName": "John Doe",
+      "phone": "+1 555 123 4567",
+      "address": "123 Main Street",
+      "postalCode": "10001",
+      "city": "New York"
+    },
+    "actions": {
+      "saving": "Saving...",
+      "save": "Save changes"
+    },
+    "messages": {
+      "updated": "Profile updated successfully",
+      "genericError": "An error occurred",
+      "errorPrefix": "Error: "
+    }
+  },
+  "orders": {
+    "logs": {
+      "loadError": "Error while loading orders:"
+    },
+    "authRequired": "Please log in to see your orders",
+    "titles": {
+      "chef": "Exception Archive",
+      "client": "My History"
+    },
+    "stats": {
+      "total": "Total",
+      "pending": "Pending"
+    },
+    "empty": {
+      "chefTitle": "No orders recorded",
+      "clientTitle": "You have no orders",
+      "chefText": "Customer orders will appear here once they place an order.",
+      "clientText": "Start shopping in the store"
+    },
+    "status": {
+      "pending": "Pending",
+      "awaiting_quote": "Awaiting quote",
+      "awaiting_quote_short": "Awaiting quote",
+      "quote_ready": "Quote ready (to pay)",
+      "confirmed": "Confirmed",
+      "preparing": "Preparing",
+      "ready": "Ready",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    },
+    "messages": {
+      "statusUpdated": "Order status updated: {{status}}",
+      "genericError": "An error occurred",
+      "updateError": "Update error: {{message}}",
+      "invalidPrice": "Please enter a valid price",
+      "quoteSent": "Quote sent to customer!",
+      "quoteError": "Error sending quote",
+      "reorderAdded": "Items were added to your cart"
+    },
+    "actions": {
+      "exportCsv": "Export CSV",
+      "payOrder": "Pay order",
+      "reorder": "Reorder",
+      "quotePricePlaceholder": "Quote price (€)",
+      "validateQuote": "Validate quote",
+      "inProgress": "In progress",
+      "complete": "Complete",
+      "markDelivered": "Mark delivered"
+    },
+    "labels": {
+      "address": "Address",
+      "deliveryDate": "Requested delivery date",
+      "clientId": "Client ID",
+      "total": "Total"
+    },
+    "csv": {
+      "number": "Number",
+      "date": "Date",
+      "total": "Total",
+      "status": "Status",
+      "delivery": "Delivery",
+      "address": "Address"
+    },
+    "orderLabel": "Order",
+    "itemsTitle": "Items:",
+    "quote": "On Quote",
+    "aiModelTitle": "Requested cake model (AI):"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "backHome": "Back to home"
+  },
+  "cartDrawer": {
+    "title": "Your cart",
+    "total": "Total",
+    "empty": {
+      "title": "Your cart is empty",
+      "subtitle": "Discover our delicious pastries",
+      "cta": "View products"
+    },
+    "actions": {
+      "remove": "Remove",
+      "checkout": "Place order"
+    },
+    "aria": {
+      "cart": "Cart",
+      "close": "Close cart",
+      "decreaseQty": "Decrease quantity",
+      "increaseQty": "Increase quantity",
+      "removeFromCart": "Remove {{name}} from cart"
+    }
+  },
+  "orderTracking": {
+    "title": "Order tracking",
+    "cancelledTitle": "Order cancelled",
+    "cancelledText": "This order has been cancelled",
+    "delivery": "Expected delivery: {{date}}",
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "preparing": "Preparing",
+      "ready": "Ready",
+      "delivered": "Delivered"
+    },
+    "desc": {
+      "pending": "Order received",
+      "confirmed": "Order confirmed",
+      "preparing": "The chef is preparing your pastries",
+      "ready": "Ready for delivery",
+      "delivered": "Delivery completed"
+    }
+  },
+  "errorBoundary": {
+    "network": {
+      "title": "Connection problem",
+      "text": "Unable to connect to the server. Please check your internet connection."
+    },
+    "generic": {
+      "title": "An error occurred",
+      "text": "An unexpected error occurred."
+    },
+    "actions": {
+      "retry": "Retry",
+      "reload": "Reload page"
+    }
+  },
+  "productDetails": {
+    "close": "Close",
+    "available": "Available",
+    "inStock": "In stock ({{count}} left)",
+    "description": "Description",
+    "reviewsCount": "({{count}} reviews)",
+    "lowStock": "Only {{count}} items left in stock!"
+  },
+  "productReviews": {
+    "title": "Customer reviews for {{name}} ({{count}})",
+    "loading": "Loading reviews...",
+    "empty": "No reviews yet. Be the first to leave one!",
+    "fields": {
+      "rating": "Rating",
+      "comment": "Comment (optional)",
+      "commentPlaceholder": "Share your experience..."
+    },
+    "actions": {
+      "leaveReview": "Leave a review",
+      "cancel": "Cancel",
+      "sending": "Sending...",
+      "publish": "Publish",
+      "deleteAria": "Delete my review"
+    },
+    "messages": {
+      "loginRequired": "Please log in to leave a review",
+      "saved": "Review saved successfully!",
+      "saveError": "Unable to save review",
+      "confirmDelete": "Are you sure you want to delete your review?",
+      "deleted": "Review deleted",
+      "deleteError": "Unable to delete review",
+      "errorPrefix": "Error: "
+    },
+    "logs": {
+      "loadError": "Error while loading reviews:"
+    }
+  },
+  "recommendations": {
+    "title": "You may also like",
+    "logs": {
+      "loadError": "Error while loading recommendations:"
+    }
+  },
+  "paymentForm": {
+    "cardInfo": "Card information",
+    "secureNote": "Your data is encrypted and secured by Stripe.",
+    "processing": "Processing...",
+    "pay": "Pay {{amount}} €",
+    "errors": {
+      "cardIncomplete": "Please complete the card information.",
+      "cardDeclined": "Card was declined.",
+      "processing": "An error occurred while processing payment."
+    }
+  },
+  "chatbot": {
+    "title": "Assistant Suggestions",
+    "inputPlaceholder": "Describe your craving (e.g., chocolate, light, fruity)",
+    "suggestionTitle": "Chef suggestion:",
+    "footerLine1": "Suggestions",
+    "footerLine2": "tailored to your mood",
+    "aria": {
+      "assistant": "Assistant",
+      "close": "Close"
+    },
+    "actions": {
+      "copy": "Copy",
+      "visual": "Visual",
+      "analyzing": "Analyzing...",
+      "suggest": "Suggest"
+    },
+    "service": {
+      "localFallback": "Local fallback"
+    },
+    "messages": {
+      "getSuggestionFirst": "Please get a suggestion first",
+      "copied": "Text copied",
+      "copyError": "Unable to copy"
+    },
+    "fallback": {
+      "romantic": "A beautiful romantic cake to share an unforgettable moment.",
+      "relax": "A light and soothing treat to help you relax.",
+      "default": "A festive and colorful creation to celebrate your day!"
+    }
+  },
+  "orderFilters": {
+    "search": "Search",
+    "searchPlaceholder": "Order number, client ID, address...",
+    "sortBy": "Sort by",
+    "sort": {
+      "date": "Date",
+      "total": "Amount",
+      "status": "Status"
+    },
+    "asc": "ascending",
+    "desc": "descending",
+    "sortAria": "Sort {{order}}",
+    "status": {
+      "all": "All",
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "preparing": "Preparing",
+      "ready": "Ready",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    }
+  }
+}

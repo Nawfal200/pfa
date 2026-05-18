@@ -1,0 +1,193 @@
+/* ═══════════════════════════════════════════════════════════════
+   ORDER TRACKING COMPONENT
+   Visual timeline for order status
+   ═══════════════════════════════════════════════════════════════ */
+
+.order-tracking {
+    padding: var(--spacing-6);
+    background: var(--color-white);
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(67, 41, 39, 0.08);
+    border: 1px solid var(--color-secondary-dark);
+}
+
+.order-tracking.cancelled {
+    background: var(--color-error-light);
+    border: 1px solid var(--color-error);
+}
+
+.tracking-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-6);
+    padding-bottom: var(--spacing-5);
+    border-bottom: 2px dashed var(--color-secondary-dark);
+}
+
+.tracking-header h4 {
+    margin: 0;
+    font-weight: var(--font-semibold);
+    color: var(--color-primary);
+}
+
+.tracking-number {
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    font-family: monospace;
+}
+
+.tracking-icon.cancelled {
+    font-size: 2rem;
+    margin-right: var(--spacing-3);
+}
+
+.tracking-info h4 {
+    margin: 0 0 var(--spacing-1);
+    color: var(--color-error);
+}
+
+.tracking-info p {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+}
+
+/* Timeline */
+.tracking-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-1);
+}
+
+.timeline-step {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-4);
+    opacity: 0.4;
+    transition: var(--transition-all);
+}
+
+.timeline-step.completed,
+.timeline-step.current {
+    opacity: 1;
+}
+
+.step-marker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-1);
+}
+
+.step-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    background: var(--color-secondary-light);
+    border: 2px solid var(--color-secondary-dark);
+    border-radius: var(--radius-full);
+    color: var(--color-primary);
+    transition: var(--transition-all);
+}
+
+.timeline-step.completed .step-icon {
+    background: var(--color-success-light);
+    border-color: var(--color-success);
+    color: var(--color-success);
+}
+
+.timeline-step.current .step-icon {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-secondary);
+    box-shadow: 0 0 0 4px rgba(215, 185, 174, 0.3);
+    animation: pulse 2s var(--ease-in-out) infinite;
+}
+
+.step-line {
+    width: 2px;
+    height: 24px;
+    background: var(--color-secondary-dark);
+    transition: var(--transition-colors);
+}
+
+.timeline-step.completed .step-line {
+    background: var(--color-success);
+}
+
+.step-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-1);
+    padding-top: var(--spacing-2);
+    padding-bottom: var(--spacing-4);
+}
+
+.step-label {
+    font-weight: var(--font-medium);
+    color: var(--color-primary);
+}
+
+.step-desc {
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+}
+
+/* Delivery Info - Maquette livraison */
+.tracking-delivery {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-3);
+    margin-top: var(--spacing-4);
+    padding: var(--spacing-4);
+    background: var(--color-secondary-light);
+    border: 2px solid var(--color-accent);
+    border-radius: var(--radius-xl);
+    font-size: var(--text-sm);
+    color: var(--color-primary);
+}
+
+.tracking-delivery strong {
+    display: block;
+    margin-bottom: 0.25rem;
+    color: var(--color-primary);
+}
+
+.tracking-delivery p {
+    margin: 0;
+    color: var(--text-secondary);
+}
+
+.tracking-delivery.tracking-address {
+    margin-top: var(--spacing-2);
+    border-color: var(--color-secondary-dark);
+    background: var(--color-white);
+}
+
+.tracking-delivery-date,
+.tracking-delivery-address {
+    font-size: var(--text-base);
+    font-weight: 500;
+}
+
+.delivery-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 4px var(--color-accent-light);
+    }
+
+    50% {
+        box-shadow: 0 0 0 8px transparent;
+    }
+}

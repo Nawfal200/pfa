@@ -1,0 +1,44 @@
+.favorite-btn {
+  background: var(--color-white);
+  border: 2px solid var(--color-secondary-dark);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 0;
+  box-shadow: 0 4px 10px rgba(67, 41, 39, 0.05);
+}
+
+.favorite-btn:hover {
+  background: var(--color-secondary-light);
+  border-color: var(--color-accent);
+  transform: scale(1.15) rotate(5deg);
+  box-shadow: 0 6px 15px rgba(67, 41, 39, 0.1);
+}
+
+.favorite-btn.favorited {
+  background: var(--color-error-light);
+  border-color: var(--color-error);
+  color: var(--color-error);
+  transform: scale(1.1);
+}
+
+.favorite-btn.favorited:hover {
+  background: var(--color-error-light);
+  border-color: var(--color-error-dark, var(--color-error));
+  transform: scale(1.2) rotate(-5deg);
+}
+
+.favorite-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.favorite-icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}

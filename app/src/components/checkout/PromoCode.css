@@ -1,0 +1,125 @@
+/* ═══════════════════════════════════════════════════════════════
+   PROMO CODE COMPONENT
+   ═══════════════════════════════════════════════════════════════ */
+
+.promo-code {
+    padding: var(--spacing-5);
+    background: var(--color-secondary-light);
+    border-radius: 16px;
+    border: 2px dashed var(--color-accent);
+}
+
+.promo-input-group {
+    display: flex;
+    gap: var(--spacing-3);
+}
+
+.promo-input {
+    flex: 1;
+    padding: var(--spacing-3) var(--spacing-4);
+    border: 1px solid var(--color-secondary-dark);
+    border-radius: 12px;
+    font-size: var(--text-sm);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    background: var(--color-white);
+    transition: all 0.3s ease;
+}
+
+.promo-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(67, 41, 39, 0.1);
+}
+
+.promo-btn {
+    padding: var(--spacing-3) var(--spacing-6);
+    background: var(--color-primary);
+    color: var(--color-secondary);
+    border: none;
+    border-radius: 12px;
+    font-size: var(--text-sm);
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(67, 41, 39, 0.15);
+}
+
+.promo-btn:hover:not(:disabled) {
+    background: var(--color-primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(67, 41, 39, 0.25);
+}
+
+.promo-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.promo-error {
+    margin: var(--spacing-2) 0 0;
+    font-size: var(--text-xs);
+    color: var(--color-error);
+}
+
+.promo-hint {
+    margin: var(--spacing-2) 0 0;
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+}
+
+/* Applied State */
+.promo-applied {
+    padding: var(--spacing-3);
+    background: var(--color-success-light);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-success);
+}
+
+.promo-success {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+}
+
+.promo-icon {
+    font-size: 1.5rem;
+}
+
+.promo-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-1);
+}
+
+.promo-code-text {
+    font-weight: var(--font-bold);
+    color: var(--color-success);
+    font-size: var(--text-sm);
+    letter-spacing: 0.05em;
+}
+
+.promo-discount {
+    font-size: var(--text-xs);
+    color: var(--text-secondary);
+}
+
+.promo-remove {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: var(--transition-colors);
+}
+
+.promo-remove:hover {
+    color: var(--color-error);
+}

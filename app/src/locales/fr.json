@@ -1,0 +1,670 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "createCake": "Créer mon Gâteau",
+    "myOrders": "Mes Commandes",
+    "dashboard": "Dashboard",
+    "analytics": "Analytics",
+    "orders": "Commandes",
+    "purchases": "Achats",
+    "products": "Produits",
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "menu": "Menu",
+    "cart": "Panier ({{count}} articles)"
+  },
+  "home": {
+    "hero": {
+      "badge": "MAISON D'EXCEPTION",
+      "title": "L'Art de la Pâtisserie",
+      "subtitle1": "L'excellence du savoir-faire artisanal français sublimée par des ingrédients d'exception.",
+      "subtitle2": "Chaque création est une invitation à un voyage sensoriel unique.",
+      "cta": "Explorer la Collection",
+      "secondaryCta": "Héritage & Passion",
+      "scroll": "Découvrir"
+    },
+    "features": {
+      "badge": "Nos Valeurs",
+      "title": "Pourquoi nous choisir ?",
+      "quality": {
+        "title": "Artisanat de qualité",
+        "desc": "Chaque création est préparée avec soin et passion par nos pâtissiers experts."
+      },
+      "ingredients": {
+        "title": "Ingrédients frais",
+        "desc": "Nous utilisons uniquement des ingrédients frais et de qualité supérieure."
+      },
+      "love": {
+        "title": "Fait avec amour",
+        "desc": "Chaque gâteau est une œuvre d'art créée avec passion et dévouement."
+      },
+      "custom": {
+        "title": "Créations sur mesure",
+        "desc": "Nous créons des pâtisseries personnalisées selon vos goûts."
+      }
+    },
+    "gallery": {
+      "badge": "Notre Galerie",
+      "title": "Nos Créations",
+      "subtitle": "Découvrez notre sélection de pâtisseries artisanales"
+    },
+    "about": {
+      "badge": "Notre Histoire",
+      "title": "Une passion transmise de génération en génération",
+      "text": "Depuis notre création, nous nous engageons à créer des pâtisseries exceptionnelles qui éveillent vos sens et créent des moments inoubliables. Chaque gâteau, chaque dessert est une œuvre d'art unique, préparée avec les meilleurs ingrédients et une attention particulière aux détails.",
+      "stats": {
+        "experience": "Années d'expérience",
+        "creations": "Créations uniques",
+        "clients": "Clients satisfaits"
+      }
+    },
+    "cta": {
+      "title": "Prêt à découvrir nos créations ?",
+      "text": "Parcourez notre catalogue et laissez-vous séduire par nos délices artisanaux",
+      "button": "Voir nos produits"
+    },
+    "footer": {
+      "description": "L'excellence du savoir-faire artisanal français à Casablanca. Des créations uniques pour des moments d'exception.",
+      "navTitle": "Navigation",
+      "contactTitle": "Contact",
+      "findUs": "Nous trouver",
+      "rights": "© 2024 Pâtisserie Artisanale. Tous droits réservés.",
+      "legal": "Mentions Légales",
+      "cgv": "CGV",
+      "contact": "Contact",
+      "surMesure": "Sur Mesure"
+    }
+  },
+  "shop": {
+    "hero": {
+      "badge": "MAISON D'EXCEPTION",
+      "chefBadge": "Atelier de Création",
+      "title": "La Collection",
+      "chefTitle": "Maître Pâtissier",
+      "subtitle": "L'excellence du savoir-faire français à travers nos créations emblématiques.",
+      "chefSubtitle": "L'art de sublimer chaque ingrédient en une création unique."
+    },
+    "filters": {
+      "searchPlaceholder": "Rechercher un produit..."
+    },
+    "categories": {
+      "all": "Tous",
+      "cake": "Gâteaux",
+      "pastry": "Pâtisseries",
+      "dessert": "Desserts",
+      "special": "Spéciaux"
+    },
+    "product": {
+      "modifier": "Modifier",
+      "ajouter": "Ajouter",
+      "details": "Détails",
+      "unavailable": "Indisponible",
+      "stock": "Stock: {{count}}",
+      "outOfStock": "Rupture",
+      "addToCartAria": "Ajouter {{name}} au panier"
+    },
+    "empty": {
+      "title": "Aucun produit trouvé",
+      "text": "Essayez de modifier vos critères de recherche",
+      "reset": "Réinitialiser les filtres"
+    },
+    "messages": {
+      "errorLoading": "Erreur lors du chargement des produits",
+      "noProducts": "Aucun produit trouvé dans la base de données.",
+      "chefNoOrder": "Les chefs ne peuvent pas commander",
+      "outOfStock": "{{name}} est en rupture de stock",
+      "insufficientStock": "Stock insuffisant pour {{name}}",
+      "addedToCart": "{{name}} ajouté au panier"
+    }
+  },
+  "checkout": {
+    "steps": {
+      "cart": "Panier",
+      "delivery": "Livraison",
+      "payment": "Paiement",
+      "confirm": "Confirmation"
+    },
+    "chef": {
+      "title": "Accès réservé aux clients",
+      "text": "En tant que chef, vous ne pouvez pas passer de commandes.",
+      "dashboard": "Aller au Dashboard"
+    },
+    "errors": {
+      "errorPrefix": "Erreur: ",
+      "orderNotFound": "Commande introuvable ou déjà payée",
+      "loadError": "Erreur lors du chargement de la commande",
+      "loginRequired": "Veuillez vous connecter pour commander",
+      "termsRequired": "Veuillez accepter les conditions générales"
+    },
+    "cart": {
+      "title": "Récapitulatif du panier",
+      "empty": "Votre panier est vide",
+      "emptyText": "Ajoutez des délicieuses pâtisseries pour commencer",
+      "viewShop": "Voir la boutique",
+      "continue": "Continuer mes achats",
+      "summary": "Résumé de la commande",
+      "subtotal": "Sous-total",
+      "discount": "Remise",
+      "deliveryFee": "Frais de livraison",
+      "free": "Offert",
+      "total": "Total",
+      "next": "Passer à la livraison"
+    },
+    "delivery": {
+      "title": "Informations de livraison",
+      "address": "Adresse *",
+      "addressPlaceholder": "123 Rue de la Pâtisserie",
+      "city": "Ville *",
+      "cityPlaceholder": "Paris",
+      "postalCode": "Code Postal *",
+      "postalCodePlaceholder": "75001",
+      "phone": "Téléphone *",
+      "phonePlaceholder": "06 12 34 56 78",
+      "date": "Date de livraison *",
+      "timeSlot": "Créneau horaire *",
+      "notes": "Instructions de livraison (optionnel)",
+      "notesPlaceholder": "Ex: Sonnez au 2ème étage, code portail: 1234...",
+      "back": "Retour au panier",
+      "next": "Passer au paiement"
+    },
+    "payment": {
+      "title": "Mode de paiement",
+      "card": "Carte bancaire",
+      "cardDesc": "Visa, Mastercard, CB",
+      "cash": "Paiement à la livraison",
+      "cashDesc": "Espèces ou carte",
+      "secure": "Sécurisé",
+      "terms": "J'accepte les",
+      "termsLink": "conditions générales de vente",
+      "back": "Retour à la livraison",
+      "pay": "Payer {{amount}} €"
+    },
+    "confirm": {
+      "title": "Récapitulatif de commande",
+      "successTitle": "Commande confirmée !",
+      "text": "Merci pour votre commande. Vous recevrez un email de confirmation.",
+      "orderNumber": "Commande n°{{number}}",
+      "viewOrders": "Voir mes commandes",
+      "itemsTitle": "Articles ({{count}})",
+      "deliveryTitle": "Livraison",
+      "paymentTitle": "Paiement",
+      "quote": "Sur Devis"
+    },
+    "summary": {
+      "title": "Résumé",
+      "itemsCount": "Sous-total ({{count}} articles)",
+      "discount": "Réduction ({{code}})",
+      "free": "Gratuite",
+      "freeDeliveryNote": "Plus que {{amount}} € pour la livraison gratuite !",
+      "total": "Total",
+      "toDefine": "À définir"
+    },
+    "customization": {
+      "title": "Configurateur en Temps Réel",
+      "subtitle": "Personnalisez votre création avec prévisualisation instantanée"
+    },
+    "ai": {
+      "title": "Générateur d'Image",
+      "description": "Le prompt de l'assistant a été automatiquement ajouté ci-dessous. Vous pouvez le modifier ou cliquer directement sur générer.",
+      "placeholder": "Le prompt apparaîtra ici...",
+      "generate": "Générer le visuel par IA",
+      "retry": "Réessayer la génération",
+      "error": "Le service principal est temporairement saturé.",
+      "hint": "Conseil : Si l'erreur persiste, essayez un prompt plus simple ou attendez quelques instants.",
+      "success": "Ce visuel sera envoyé au Chef pour sa demande de devis.",
+      "generated": "Généré par IA",
+      "preview": "Votre gâteau personnalisé",
+      "steps": {
+        "requesting": "Connexion au service...",
+        "polling": "Création du gâteau (IA)...",
+        "loading": "Affichage du visuel...",
+        "idle": "Générer le visuel"
+      }
+    },
+    "configurator": {
+      "preview": "Prévisualisation en Temps Réel",
+      "estimatedPrice": "Prix estimé:",
+      "parts": "Parts:",
+      "allergies": "Allergies:",
+      "title": "Personnalisez votre création",
+      "messageLabel": "Message sur le gâteau (max 30 caractères)",
+      "messagePlaceholder": "Ex: Joyeux Anniversaire !",
+      "portionsLabel": "Nombre de parts",
+      "eventLabel": "Type d'événement",
+      "colorLabel": "Couleur principale",
+      "decorationsLabel": "Décorations supplémentaires",
+      "allergiesLabel": "Allergies / Régimes alimentaires",
+      "specialRequestLabel": "Demande spéciale au Chef",
+      "specialRequestPlaceholder": "Précisez ici vos envies de couleurs, thèmes ou ingrédients spécifiques...",
+      "options": {
+        "allergies": {
+          "gluten-free": "Sans gluten",
+          "lactose-free": "Sans lactose",
+          "vegan": "Végan",
+          "nut-free": "Sans fruits à coque"
+        },
+        "events": {
+          "birthday": "Anniversaire",
+          "wedding": "Mariage",
+          "baptism": "Baptême",
+          "corporate": "Événement entreprise",
+          "other": "Autre"
+        },
+        "colors": {
+          "Rose": "Rose",
+          "Bleu": "Bleu",
+          "Vert": "Vert",
+          "Jaune": "Jaune",
+          "Violet": "Violet",
+          "Blanc": "Blanc",
+          "Chocolat": "Chocolat"
+        },
+        "decorations": {
+          "flowers": "Fleurs",
+          "chocolate": "Chocolat",
+          "fruits": "Fruits",
+          "gold": "Détails dorés",
+          "ribbon": "Ruban"
+        }
+      }
+    },
+    "actions": {
+      "back": "← Retour",
+      "continue": "Continuer",
+      "nextPayment": "Continuer vers le paiement",
+      "verifyOrder": "Vérifier la commande",
+      "confirm": "Confirmer ({{amount}} €)",
+      "processing": "Traitement..."
+    },
+    "security": {
+      "securePayment": "Paiement sécurisé",
+      "carefulDelivery": "Livraison soignée"
+    },
+    "messages": {
+      "success": "Commande passée avec succès !",
+      "paymentSuccess": "Paiement accepté !",
+      "error": "Une erreur est survenue"
+    }
+  },
+  "auth": {
+    "brand": {
+      "title": "L'art de la pâtisserie à portée de main",
+      "subtitle": "Découvrez nos créations artisanales et commandez en quelques clics"
+    },
+    "tabs": {
+      "login": "Connexion",
+      "register": "Inscription"
+    },
+    "header": {
+      "login": {
+        "title": "Bon retour !",
+        "subtitle": "Connectez-vous pour accéder à votre espace"
+      },
+      "register": {
+        "title": "Créer un compte",
+        "subtitle": "Rejoignez notre communauté gourmande"
+      }
+    },
+    "login": {
+      "title": "Connexion",
+      "button": "Se connecter",
+      "switch": "Pas de compte ? S'inscrire"
+    },
+    "register": {
+      "title": "Inscription",
+      "button": "Créer mon compte",
+      "switch": "Déjà un compte ? Se connecter"
+    },
+    "fields": {
+      "email": "Email",
+      "emailPlaceholder": "votre@email.com",
+      "password": "Mot de passe",
+      "passwordPlaceholder": "••••••••",
+      "confirmPassword": "Confirmer le mot de passe",
+      "type": "Type de compte",
+      "chefConfirmation": "Mot de confirmation Chef",
+      "chefPlaceholder": "Entrez le mot de confirmation",
+      "chefHint": "Contactez l'administrateur pour l'obtenir"
+    },
+    "roles": {
+      "client": "Client",
+      "clientDesc": "Commander des pâtisseries",
+      "chef": "Chef",
+      "chefDesc": "Gérer la boutique"
+    },
+    "divider": "ou continuer avec",
+    "social": {
+      "google": "Google",
+      "facebook": "Facebook"
+    },
+    "errors": {
+      "emailNotConfirmed": "Veuillez confirmer votre email avant de vous connecter.",
+      "invalidCredentials": "Email ou mot de passe incorrect.",
+      "tooManyRequests": "Trop de tentatives. Veuillez patienter quelques instants.",
+      "network": "Erreur de connexion réseau. Vérifiez votre connexion internet.",
+      "unexpected": "Une erreur inattendue est survenue",
+      "resendSuccess": "Email de confirmation renvoyé !",
+      "resendError": "Erreur lors de l'envoi",
+      "passwordsDontMatch": "Les mots de passe ne correspondent pas",
+      "passwordTooShort": "Le mot de passe doit contenir au moins 6 caractères",
+      "chefWordLoading": "Chargement du mot de confirmation en cours. Veuillez patienter...",
+      "chefWordIncorrect": "Mot de confirmation chef incorrect.",
+      "emailAlreadyRegistered": "Cet email est déjà enregistré.",
+      "userNotCreated": "Erreur : Aucun utilisateur créé.",
+      "enterEmail": "Veuillez entrer votre email"
+    },
+    "messages": {
+      "registerSuccess": "Inscription réussie !",
+      "registerSuccessConfirm": "Inscription réussie ! Vérifiez votre email pour confirmer votre compte."
+    },
+    "resendBtn": "Renvoyer l'email",
+    "passwordStrength": {
+      "weak": "Faible",
+      "medium": "Moyen",
+      "strong": "Fort"
+    }
+  },
+  "common": {
+    "chefRole": "Chef Pâtissier",
+    "loading": "Chargement..."
+  },
+  "cart": {
+    "title": "Mon Panier",
+    "quote": "Sur Devis",
+    "chef": {
+      "title": "Accès réservé aux clients",
+      "text": "En tant que chef, vous ne pouvez pas passer de commandes.",
+      "dashboard": "Aller au Dashboard"
+    },
+    "empty": {
+      "title": "Votre panier est vide",
+      "text": "Ajoutez des produits depuis la boutique",
+      "cta": "Aller à la boutique"
+    },
+    "summary": {
+      "title": "Résumé",
+      "subtotal": "Sous-total",
+      "delivery": "Livraison",
+      "deliveryPending": "Calculé à l'étape suivante",
+      "totalPending": "Total provisoire",
+      "quoteNotice": "* Votre panier contient une demande de devis. Le prix final sera validé par le Chef."
+    },
+    "actions": {
+      "remove": "Supprimer",
+      "sendQuote": "Envoyer la demande au Chef",
+      "checkout": "Valider le panier"
+    },
+    "messages": {
+      "loginRequired": "Veuillez vous connecter pour valider votre panier",
+      "empty": "Votre panier est vide",
+      "quoteSent": "Demande de devis envoyée avec succès ! Le Chef vous répondra bientôt.",
+      "quoteError": "Erreur lors de l'envoi de la demande. Veuillez réessayer."
+    }
+  },
+  "profile": {
+    "title": "Mon Profil",
+    "subtitle": "Gérez vos informations personnelles et de livraison",
+    "sections": {
+      "personal": "Informations personnelles",
+      "delivery": "Adresse de livraison par défaut"
+    },
+    "fields": {
+      "email": "Email",
+      "emailHint": "L'email ne peut pas être modifié",
+      "fullName": "Nom complet",
+      "phone": "Téléphone",
+      "address": "Adresse",
+      "postalCode": "Code Postal",
+      "city": "Ville"
+    },
+    "placeholders": {
+      "fullName": "Jean Dupont",
+      "phone": "06 12 34 56 78",
+      "address": "123 Rue de la Paix",
+      "postalCode": "75000",
+      "city": "Paris"
+    },
+    "actions": {
+      "saving": "Enregistrement...",
+      "save": "Enregistrer les modifications"
+    },
+    "messages": {
+      "updated": "Profil mis à jour avec succès",
+      "genericError": "Une erreur est survenue",
+      "errorPrefix": "Erreur: "
+    }
+  },
+  "orders": {
+    "logs": {
+      "loadError": "Erreur lors du chargement des commandes:"
+    },
+    "authRequired": "Veuillez vous connecter pour voir vos commandes",
+    "titles": {
+      "chef": "Archives d'Exception",
+      "client": "Mon Historique"
+    },
+    "stats": {
+      "total": "Total",
+      "pending": "En attente"
+    },
+    "empty": {
+      "chefTitle": "Aucune commande enregistrée",
+      "clientTitle": "Vous n'avez aucune commande",
+      "chefText": "Les commandes des clients apparaîtront ici une fois qu'ils auront passé une commande.",
+      "clientText": "Commencez à faire vos achats dans la boutique"
+    },
+    "status": {
+      "pending": "En attente",
+      "awaiting_quote": "En attente de devis",
+      "awaiting_quote_short": "Attente devis",
+      "quote_ready": "Devis prêt (à payer)",
+      "confirmed": "Confirmée",
+      "preparing": "En préparation",
+      "ready": "Prête",
+      "delivered": "Livrée",
+      "cancelled": "Annulée"
+    },
+    "messages": {
+      "statusUpdated": "Statut de la commande mis à jour: {{status}}",
+      "genericError": "Une erreur est survenue",
+      "updateError": "Erreur lors de la mise à jour: {{message}}",
+      "invalidPrice": "Veuillez entrer un prix valide",
+      "quoteSent": "Devis envoyé au client !",
+      "quoteError": "Erreur lors de l'envoi du devis",
+      "reorderAdded": "Les articles ont été ajoutés à votre panier"
+    },
+    "actions": {
+      "exportCsv": "Exporter CSV",
+      "payOrder": "Payer la commande",
+      "reorder": "Commander à nouveau",
+      "quotePricePlaceholder": "Prix du devis (€)",
+      "validateQuote": "Valider devis",
+      "inProgress": "En cours",
+      "complete": "Terminer",
+      "markDelivered": "Marquer livrée"
+    },
+    "labels": {
+      "address": "Adresse",
+      "deliveryDate": "Date de livraison souhaitée",
+      "clientId": "Client ID",
+      "total": "Total"
+    },
+    "csv": {
+      "number": "Numéro",
+      "date": "Date",
+      "total": "Total",
+      "status": "Statut",
+      "delivery": "Livraison",
+      "address": "Adresse"
+    },
+    "orderLabel": "Commande",
+    "itemsTitle": "Articles :",
+    "quote": "Sur Devis",
+    "aiModelTitle": "Modèle de gâteau demandé (IA) :"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "backHome": "Retour à l'accueil"
+  },
+  "cartDrawer": {
+    "title": "Votre panier",
+    "total": "Total",
+    "empty": {
+      "title": "Votre panier est vide",
+      "subtitle": "Découvrez nos délicieuses pâtisseries",
+      "cta": "Voir les produits"
+    },
+    "actions": {
+      "remove": "Supprimer",
+      "checkout": "Passer la commande"
+    },
+    "aria": {
+      "cart": "Panier",
+      "close": "Fermer le panier",
+      "decreaseQty": "Diminuer la quantité",
+      "increaseQty": "Augmenter la quantité",
+      "removeFromCart": "Retirer {{name}} du panier"
+    }
+  },
+  "orderTracking": {
+    "title": "Suivi de commande",
+    "cancelledTitle": "Commande annulée",
+    "cancelledText": "Cette commande a été annulée",
+    "delivery": "Livraison prévue: {{date}}",
+    "status": {
+      "pending": "En attente",
+      "confirmed": "Confirmée",
+      "preparing": "En préparation",
+      "ready": "Prête",
+      "delivered": "Livrée"
+    },
+    "desc": {
+      "pending": "Commande reçue",
+      "confirmed": "Commande confirmée",
+      "preparing": "Le chef prépare vos pâtisseries",
+      "ready": "Prête pour livraison",
+      "delivered": "Livraison effectuée"
+    }
+  },
+  "errorBoundary": {
+    "network": {
+      "title": "Problème de connexion",
+      "text": "Impossible de se connecter au serveur. Veuillez vérifier votre connexion internet."
+    },
+    "generic": {
+      "title": "Une erreur est survenue",
+      "text": "Une erreur inattendue est survenue."
+    },
+    "actions": {
+      "retry": "Réessayer",
+      "reload": "Recharger la page"
+    }
+  },
+  "productDetails": {
+    "close": "Fermer",
+    "available": "Disponible",
+    "inStock": "En stock ({{count}} restants)",
+    "description": "Description",
+    "reviewsCount": "({{count}} avis)",
+    "lowStock": "Il ne reste que {{count}} exemplaires en stock !"
+  },
+  "productReviews": {
+    "title": "Avis clients pour {{name}} ({{count}})",
+    "loading": "Chargement des avis...",
+    "empty": "Aucun avis pour le moment. Soyez le premier à en laisser un !",
+    "fields": {
+      "rating": "Note",
+      "comment": "Commentaire (optionnel)",
+      "commentPlaceholder": "Partagez votre expérience..."
+    },
+    "actions": {
+      "leaveReview": "Laisser un avis",
+      "cancel": "Annuler",
+      "sending": "Envoi...",
+      "publish": "Publier",
+      "deleteAria": "Supprimer mon avis"
+    },
+    "messages": {
+      "loginRequired": "Veuillez vous connecter pour laisser un avis",
+      "saved": "Avis enregistré avec succès !",
+      "saveError": "Impossible d'enregistrer l'avis",
+      "confirmDelete": "Êtes-vous sûr de vouloir supprimer votre avis ?",
+      "deleted": "Avis supprimé",
+      "deleteError": "Impossible de supprimer l'avis",
+      "errorPrefix": "Erreur: "
+    },
+    "logs": {
+      "loadError": "Erreur lors du chargement des avis:"
+    }
+  },
+  "recommendations": {
+    "title": "Vous pourriez aussi aimer",
+    "logs": {
+      "loadError": "Erreur lors du chargement des recommandations:"
+    }
+  },
+  "paymentForm": {
+    "cardInfo": "Informations de carte",
+    "secureNote": "Vos données sont cryptées et sécurisées par Stripe.",
+    "processing": "Traitement...",
+    "pay": "Payer {{amount}} €",
+    "errors": {
+      "cardIncomplete": "Veuillez remplir les informations de carte bancaire.",
+      "cardDeclined": "La carte a été refusée.",
+      "processing": "Une erreur est survenue lors du traitement du paiement."
+    }
+  },
+  "chatbot": {
+    "title": "Assistant Suggestions",
+    "inputPlaceholder": "Décrivez votre envie (ex: chocolat, léger, fruité)",
+    "suggestionTitle": "Suggestion du Chef :",
+    "footerLine1": "Suggestions",
+    "footerLine2": "adaptées à votre mood",
+    "aria": {
+      "assistant": "Assistant",
+      "close": "Fermer"
+    },
+    "actions": {
+      "copy": "Copier",
+      "visual": "Visuel",
+      "analyzing": "Analyse...",
+      "suggest": "Suggérer"
+    },
+    "service": {
+      "localFallback": "Fallback Local"
+    },
+    "messages": {
+      "getSuggestionFirst": "Veuillez d'abord obtenir une suggestion",
+      "copied": "Texte copié",
+      "copyError": "Impossible de copier"
+    },
+    "fallback": {
+      "romantic": "Un magnifique gâteau romantique pour partager un moment inoubliable.",
+      "relax": "Une douceur légère et apaisante pour vous détendre.",
+      "default": "Une création festive et colorée pour célébrer votre journée !"
+    }
+  },
+  "orderFilters": {
+    "search": "Rechercher",
+    "searchPlaceholder": "Numéro de commande, ID client, adresse...",
+    "sortBy": "Trier par",
+    "sort": {
+      "date": "Date",
+      "total": "Montant",
+      "status": "Statut"
+    },
+    "asc": "croissant",
+    "desc": "décroissant",
+    "sortAria": "Trier {{order}}",
+    "status": {
+      "all": "Tous",
+      "pending": "En attente",
+      "confirmed": "Confirmées",
+      "preparing": "En préparation",
+      "ready": "Prêtes",
+      "delivered": "Livrées",
+      "cancelled": "Annulées"
+    }
+  }
+}
